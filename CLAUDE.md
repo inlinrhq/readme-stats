@@ -16,6 +16,6 @@ Public GitHub Action that writes a user's inlinr stats into their README
   (`.github/workflows/release.yml`): it tags `vX.Y.Z`, creates the GitHub
   Release and moves the major tag (`v1`), so everyone on
   `inlinrhq/readme-stats@v1` runs the new code at their next run. That
-  merge waits for Thibault's written word. A merge that leaves `VERSION`
-  as it is releases nothing.
+  merge waits for Thibault's written word. A merge whose `VERSION` is
+  already tagged releases nothing.
 - The server side (the API it reads) lives in `inlinrhq/inlinr-web`.
